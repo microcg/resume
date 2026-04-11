@@ -543,56 +543,6 @@
       color: var(--brand);
     }
 
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      background: rgba(24, 18, 13, 0.72);
-      opacity: 0;
-      visibility: hidden;
-      transition: opacity 0.25s ease, visibility 0.25s ease;
-      z-index: 100;
-    }
-
-    .lightbox.open {
-      opacity: 1;
-      visibility: visible;
-    }
-
-    .lightbox-panel {
-      position: relative;
-      width: min(960px, 100%);
-      max-height: 90vh;
-      padding: 16px;
-      border-radius: 24px;
-      background: rgba(255, 250, 244, 0.98);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.24);
-    }
-
-    .lightbox-panel img {
-      width: 100%;
-      max-height: calc(90vh - 32px);
-      object-fit: contain;
-      border-radius: 16px;
-    }
-
-    .lightbox-close {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      width: 40px;
-      height: 40px;
-      border: 0;
-      border-radius: 999px;
-      background: rgba(34, 32, 27, 0.82);
-      color: #fff;
-      font-size: 22px;
-      cursor: pointer;
-    }
-
     .link-card {
       display: flex;
       align-items: center;
@@ -960,12 +910,12 @@
           <article class="card reveal">
             <h3>代表荣誉</h3>
             <ul class="bullet-list columns">
-              <li><a class="inline-link" href="#honor-lightbox" data-lightbox-open data-image="./assets/liaoning-teaching-award.jpg" data-alt="辽宁省教学成果奖一等奖证书">辽宁省教学成果奖一等奖</a></li>
-              <li><a class="inline-link" href="#honor-lightbox" data-lightbox-open data-image="./assets/ncda-excellent-teacher.jpg" data-alt="全国高校数字艺术设计大赛优秀指导教师证书">全国高校数字艺术设计大赛优秀指导教师</a></li>
-              <li><a class="inline-link" href="#honor-lightbox" data-lightbox-open data-image="./assets/ad-award-teacher.jpg" data-alt="全国大学生广告奖优秀指导教师证书">全国大学生广告奖优秀指导教师</a></li>
-              <li><a class="inline-link" href="#honor-lightbox" data-lightbox-open data-image="./assets/vr-first-prize.jpg" data-alt="2021年全国新职业技术技能大赛辽宁省虚拟现实工程技术人员第一名证书">辽宁省“虚拟现实工程技术人员”第一名</a></li>
-              <li><a class="inline-link" href="#honor-lightbox" data-lightbox-open data-image="./assets/liaoning-jishunengshou.jpg" data-alt="辽宁省技术能手荣誉称号证书">辽宁省技术能手</a></li>
-              <li><a class="inline-link" href="#honor-lightbox" data-lightbox-open data-image="./assets/liaoning-ai-award.jpg" data-alt="辽宁省青年 AI 创新大赛企业赛道三等奖证书">辽宁省青年 AI 创新大赛企业赛道三等奖</a></li>
+              <li><a class="inline-link" href="./assets/liaoning-teaching-award.jpg" target="_blank" rel="noreferrer">辽宁省教学成果奖一等奖</a></li>
+              <li><a class="inline-link" href="./assets/ncda-excellent-teacher.jpg" target="_blank" rel="noreferrer">全国高校数字艺术设计大赛优秀指导教师</a></li>
+              <li><a class="inline-link" href="./assets/ad-award-teacher.jpg" target="_blank" rel="noreferrer">全国大学生广告奖优秀指导教师</a></li>
+              <li><a class="inline-link" href="./assets/vr-first-prize.jpg" target="_blank" rel="noreferrer">辽宁省“虚拟现实工程技术人员”第一名</a></li>
+              <li><a class="inline-link" href="./assets/liaoning-jishunengshou.jpg" target="_blank" rel="noreferrer">辽宁省技术能手</a></li>
+              <li><a class="inline-link" href="./assets/liaoning-ai-award.jpg" target="_blank" rel="noreferrer">辽宁省青年 AI 创新大赛企业赛道三等奖</a></li>
             </ul>
           </article>
           <article class="card reveal">
@@ -1067,13 +1017,6 @@
     </footer>
   </div>
 
-  <div class="lightbox" id="honor-lightbox" aria-hidden="true">
-    <div class="lightbox-panel">
-      <button class="lightbox-close" type="button" aria-label="关闭" data-lightbox-close>&times;</button>
-      <img src="./assets/liaoning-jishunengshou.jpg" alt="荣誉证书预览" data-lightbox-image>
-    </div>
-  </div>
-
   <script>
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
@@ -1085,42 +1028,6 @@
     }, { threshold: 0.12 });
 
     document.querySelectorAll('.reveal').forEach((node) => observer.observe(node));
-
-    const lightbox = document.getElementById('honor-lightbox');
-    const openTriggers = document.querySelectorAll('[data-lightbox-open]');
-    const closeTrigger = document.querySelector('[data-lightbox-close]');
-    const lightboxImage = document.querySelector('[data-lightbox-image]');
-
-    const closeLightbox = () => {
-      lightbox.classList.remove('open');
-      lightbox.setAttribute('aria-hidden', 'true');
-      document.body.style.overflow = '';
-    };
-
-    for (let i = 0; i < openTriggers.length; i += 1) {
-      openTriggers[i].addEventListener('click', (event) => {
-        event.preventDefault();
-        lightboxImage.src = openTriggers[i].getAttribute('data-image');
-        lightboxImage.alt = openTriggers[i].getAttribute('data-alt') || '荣誉证书预览';
-        lightbox.classList.add('open');
-        lightbox.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-      });
-    }
-
-    closeTrigger.addEventListener('click', closeLightbox);
-
-    lightbox.addEventListener('click', (event) => {
-      if (event.target === lightbox) {
-        closeLightbox();
-      }
-    });
-
-    document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && lightbox.classList.contains('open')) {
-        closeLightbox();
-      }
-    });
   </script>
 </body>
 </html>
