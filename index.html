@@ -1097,16 +1097,16 @@
       document.body.style.overflow = '';
     };
 
-    openTriggers.forEach((trigger) => {
-      trigger.addEventListener('click', (event) => {
+    for (let i = 0; i < openTriggers.length; i += 1) {
+      openTriggers[i].addEventListener('click', (event) => {
         event.preventDefault();
-        lightboxImage.src = trigger.dataset.image;
-        lightboxImage.alt = trigger.dataset.alt || '荣誉证书预览';
+        lightboxImage.src = openTriggers[i].getAttribute('data-image');
+        lightboxImage.alt = openTriggers[i].getAttribute('data-alt') || '荣誉证书预览';
         lightbox.classList.add('open');
         lightbox.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
       });
-    });
+    }
 
     closeTrigger.addEventListener('click', closeLightbox);
 
