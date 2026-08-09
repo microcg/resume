@@ -215,6 +215,36 @@
       letter-spacing: 0.05em;
     }
 
+    .hero-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 160px;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .hero-identity {
+      min-width: 0;
+    }
+
+    .hero-portrait {
+      width: 160px;
+      height: 196px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(87, 63, 46, 0.12);
+      background: rgba(255, 255, 255, 0.62);
+      box-shadow: 0 14px 32px rgba(60, 39, 23, 0.12);
+      justify-self: end;
+    }
+
+    .hero-portrait img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
     .hero-title {
       margin: 12px 0 0;
       font-size: 1.18rem;
@@ -564,6 +594,17 @@
       .section {
         padding: 24px;
       }
+
+      .hero-head {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-portrait {
+        width: min(180px, 48vw);
+        height: auto;
+        aspect-ratio: 4 / 5;
+        justify-self: start;
+      }
     }
 
     @media (max-width: 560px) {
@@ -616,8 +657,15 @@
       <div class="hero-grid">
         <article class="hero-main panel reveal">
           <div class="eyebrow">Personal Resume</div>
-          <h1 class="hero-name">张明宝</h1>
-          <p class="hero-title">博士 · 教授 · 元宇宙研究院院长</p>
+          <div class="hero-head">
+            <div class="hero-identity">
+              <h1 class="hero-name">张明宝</h1>
+              <p class="hero-title">博士 · 教授 · 元宇宙研究院院长</p>
+            </div>
+            <div class="hero-portrait">
+              <img src="./assets/zhangmingbao-portrait.jpg" alt="张明宝个人照片">
+            </div>
+          </div>
           <p class="hero-summary">
             长期深耕教育元宇宙、虚拟仿真、数字艺术与 AI+教育，兼具高校治理、科研组织、平台建设与产业协同经验。
             目前聚焦面向医学教育、职业教育与数字教育场景的元宇宙技术研发、项目落地与人才培养体系建设。
