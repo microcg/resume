@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>张明宝 | 个人履历</title>
-  <meta name="description" content="张明宝个人履历 H5 展示页，涵盖教育背景、工作经历、业绩成果、荣誉奖励与学术成果。">
+  <title>张明宝 | 博士 教授</title>
+  <meta name="description" content="张明宝博士、教授个人履历网页，聚焦教育元宇宙、虚拟仿真、数字艺术与 AI+教育。">
   <style>
     :root {
-      --bg: #f6f1e8;
-      --paper: rgba(255, 251, 245, 0.82);
-      --panel: rgba(255, 248, 239, 0.92);
-      --ink: #22201b;
-      --muted: #635a4f;
-      --brand: #a44e23;
-      --brand-deep: #6e2f13;
-      --line: rgba(104, 72, 50, 0.16);
-      --shadow: 0 20px 60px rgba(77, 46, 24, 0.14);
-      --radius-xl: 32px;
-      --radius-lg: 24px;
-      --radius-md: 18px;
-      --max-width: 1240px;
+      --bg: #f3eee6;
+      --paper: rgba(255, 252, 247, 0.9);
+      --ink: #1f1d1a;
+      --muted: #645b52;
+      --brand: #9d4c23;
+      --brand-dark: #6f3114;
+      --line: rgba(87, 63, 46, 0.12);
+      --soft: #efe6d9;
+      --shadow: 0 18px 48px rgba(60, 39, 23, 0.12);
+      --radius-xl: 28px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --max-width: 1180px;
     }
 
     * {
@@ -32,14 +32,14 @@
 
     body {
       margin: 0;
-      font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
       color: var(--ink);
+      font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+      line-height: 1.75;
       background:
-        radial-gradient(circle at top left, rgba(197, 123, 76, 0.22), transparent 30%),
-        radial-gradient(circle at top right, rgba(82, 112, 132, 0.16), transparent 26%),
-        linear-gradient(180deg, #f8f3eb 0%, #efe4d3 52%, #f8f3eb 100%);
+        radial-gradient(circle at top left, rgba(178, 112, 71, 0.18), transparent 28%),
+        radial-gradient(circle at top right, rgba(74, 101, 118, 0.12), transparent 24%),
+        linear-gradient(180deg, #f7f3ed 0%, #eee3d3 52%, #f7f3ed 100%);
       min-height: 100vh;
-      line-height: 1.65;
     }
 
     body::before {
@@ -48,13 +48,13 @@
       inset: 0;
       pointer-events: none;
       background:
-        linear-gradient(rgba(255,255,255,0.35), rgba(255,255,255,0.12)),
+        linear-gradient(rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.08)),
         repeating-linear-gradient(
           90deg,
-          rgba(100, 61, 35, 0.03) 0,
-          rgba(100, 61, 35, 0.03) 1px,
+          rgba(115, 82, 57, 0.02) 0,
+          rgba(115, 82, 57, 0.02) 1px,
           transparent 1px,
-          transparent 120px
+          transparent 140px
         );
       mix-blend-mode: multiply;
     }
@@ -64,13 +64,8 @@
       text-decoration: none;
     }
 
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
     .shell {
-      width: min(calc(100% - 32px), var(--max-width));
+      width: min(calc(100% - 28px), var(--max-width));
       margin: 0 auto;
       position: relative;
       z-index: 1;
@@ -79,171 +74,181 @@
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 20;
+      z-index: 10;
       backdrop-filter: blur(18px);
-      background: rgba(246, 241, 232, 0.72);
-      border-bottom: 1px solid rgba(104, 72, 50, 0.08);
+      background: rgba(243, 238, 230, 0.78);
+      border-bottom: 1px solid rgba(87, 63, 46, 0.08);
     }
 
     .topbar-inner {
-      width: min(calc(100% - 32px), var(--max-width));
+      width: min(calc(100% - 28px), var(--max-width));
       margin: 0 auto;
+      padding: 14px 0;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      padding: 16px 0;
+      gap: 18px;
+    }
+
+    .brand,
+    .hero-name,
+    .section h2,
+    .career-card h3,
+    .highlight-card h3,
+    .honor-card h3 {
+      font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", sans-serif;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       min-width: 0;
     }
 
     .brand-mark {
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
+      width: 42px;
+      height: 42px;
       display: grid;
       place-items: center;
-      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-deep) 100%);
-      color: #fffdf9;
-      font-size: 20px;
-      box-shadow: 0 12px 24px rgba(111, 51, 22, 0.22);
-    }
-
-    .brand-copy strong,
-    .hero-copy h1,
-    .section-heading h2,
-    .timeline-title,
-    .card h3 {
-      font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", sans-serif;
+      border-radius: 14px;
+      color: #fffaf5;
+      font-size: 18px;
+      background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+      box-shadow: 0 10px 22px rgba(111, 49, 20, 0.24);
     }
 
     .brand-copy strong {
       display: block;
-      font-size: 1rem;
+      font-size: 0.98rem;
       letter-spacing: 0.08em;
     }
 
     .brand-copy span {
+      display: block;
       color: var(--muted);
-      font-size: 0.82rem;
+      font-size: 0.8rem;
     }
 
     .nav {
       display: flex;
       flex-wrap: wrap;
       justify-content: flex-end;
-      gap: 10px 12px;
+      gap: 8px 10px;
     }
 
     .nav a {
       padding: 8px 14px;
       border-radius: 999px;
       color: var(--muted);
-      transition: 0.25s ease;
+      transition: 0.2s ease;
     }
 
     .nav a:hover {
-      background: rgba(164, 78, 35, 0.08);
-      color: var(--brand-deep);
+      background: rgba(157, 76, 35, 0.08);
+      color: var(--brand-dark);
     }
 
     .hero {
-      padding: 48px 0 32px;
+      padding: 44px 0 18px;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr);
-      gap: 24px;
+      grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+      gap: 22px;
       align-items: stretch;
     }
 
-    .glass,
+    .panel,
     .section,
-    .card,
-    .timeline-item,
-    .list-panel {
+    .career-card,
+    .highlight-card,
+    .honor-card,
+    .contact-card {
       background: var(--paper);
-      border: 1px solid rgba(121, 84, 56, 0.08);
+      border: 1px solid rgba(87, 63, 46, 0.08);
       box-shadow: var(--shadow);
       backdrop-filter: blur(18px);
     }
 
-    .hero-panel {
+    .hero-main {
       border-radius: var(--radius-xl);
       padding: 36px;
       position: relative;
       overflow: hidden;
     }
 
-    .hero-panel::after {
+    .hero-main::after {
       content: "";
       position: absolute;
-      width: 320px;
-      height: 320px;
-      right: -140px;
+      right: -110px;
       top: -110px;
-      background: radial-gradient(circle, rgba(164, 78, 35, 0.18), transparent 70%);
+      width: 280px;
+      height: 280px;
       border-radius: 50%;
+      background: radial-gradient(circle, rgba(157, 76, 35, 0.16), transparent 68%);
     }
 
     .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 10px;
+      margin-bottom: 18px;
+      color: var(--brand);
       font-size: 0.82rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--brand);
-      margin-bottom: 18px;
     }
 
     .eyebrow::before {
       content: "";
-      width: 28px;
+      width: 30px;
       height: 1px;
       background: currentColor;
     }
 
-    .hero-copy h1 {
+    .hero-name {
       margin: 0;
-      font-size: clamp(2.4rem, 5vw, 4.5rem);
-      line-height: 1.05;
-      letter-spacing: 0.04em;
+      font-size: clamp(2.7rem, 5vw, 4.8rem);
+      line-height: 1.04;
+      letter-spacing: 0.05em;
     }
 
-    .hero-copy p {
-      margin: 18px 0 0;
+    .hero-title {
+      margin: 12px 0 0;
+      font-size: 1.18rem;
+      color: var(--brand-dark);
+      font-family: "Noto Sans SC", "Source Han Sans SC", sans-serif;
+    }
+
+    .hero-summary {
+      margin: 22px 0 0;
+      max-width: 62ch;
       color: var(--muted);
-      font-size: 1.02rem;
-      max-width: 58ch;
+      font-size: 1rem;
     }
 
     .hero-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin: 26px 0 28px;
+      gap: 10px;
+      margin: 24px 0 28px;
     }
 
     .tag {
-      padding: 10px 16px;
+      padding: 9px 14px;
       border-radius: 999px;
-      border: 1px solid rgba(164, 78, 35, 0.14);
-      background: rgba(255, 255, 255, 0.45);
-      color: var(--brand-deep);
-      font-size: 0.92rem;
+      background: rgba(255, 255, 255, 0.54);
+      border: 1px solid rgba(157, 76, 35, 0.14);
+      color: var(--brand-dark);
+      font-size: 0.9rem;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 12px;
     }
 
     .button {
@@ -254,205 +259,193 @@
       padding: 0 20px;
       border-radius: 999px;
       font-family: "Noto Sans SC", "Source Han Sans SC", sans-serif;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-    }
-
-    .button.primary {
-      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-deep) 100%);
-      color: #fffaf5;
-      box-shadow: 0 16px 28px rgba(111, 51, 22, 0.24);
-    }
-
-    .button.secondary {
-      border: 1px solid rgba(164, 78, 35, 0.18);
-      background: rgba(255, 255, 255, 0.48);
-      color: var(--ink);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     .button:hover {
       transform: translateY(-1px);
     }
 
+    .button.primary {
+      background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+      color: #fffaf4;
+      box-shadow: 0 14px 26px rgba(111, 49, 20, 0.22);
+    }
+
+    .button.secondary {
+      background: rgba(255, 255, 255, 0.55);
+      border: 1px solid rgba(87, 63, 46, 0.1);
+      color: var(--ink);
+    }
+
     .hero-side {
       display: grid;
-      gap: 20px;
+      gap: 18px;
     }
 
-    .identity {
+    .profile {
       border-radius: var(--radius-xl);
       padding: 28px;
-      background:
-        linear-gradient(160deg, rgba(255, 250, 244, 0.98), rgba(243, 231, 215, 0.86));
+      background: linear-gradient(160deg, rgba(255, 251, 246, 0.98), rgba(243, 231, 214, 0.88));
     }
 
-    .identity-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      margin-bottom: 18px;
-    }
-
-    .seal {
-      width: 72px;
-      height: 72px;
-      border-radius: 22px;
-      display: grid;
-      place-items: center;
-      background: rgba(164, 78, 35, 0.08);
-      color: var(--brand);
-      font-size: 1.7rem;
-      border: 1px solid rgba(164, 78, 35, 0.14);
-    }
-
-    .identity-header h2 {
-      margin: 0 0 8px;
-      font-size: 1.6rem;
-    }
-
-    .identity-header p {
+    .profile h2,
+    .section h2 {
       margin: 0;
+      font-size: 1.5rem;
+    }
+
+    .profile p {
+      margin: 10px 0 0;
       color: var(--muted);
     }
 
-    .profile-grid {
+    .facts {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
+      gap: 12px;
+      margin-top: 22px;
     }
 
-    .profile-item {
+    .fact {
       padding: 14px 16px;
       border-radius: var(--radius-md);
-      background: rgba(255, 255, 255, 0.54);
-      border: 1px solid rgba(104, 72, 50, 0.08);
+      background: rgba(255, 255, 255, 0.58);
+      border: 1px solid rgba(87, 63, 46, 0.08);
     }
 
-    .profile-item span {
+    .fact span {
       display: block;
       font-size: 0.76rem;
       color: var(--muted);
       margin-bottom: 4px;
     }
 
-    .profile-item strong {
-      font-size: 1rem;
+    .fact strong {
+      font-size: 0.98rem;
       word-break: break-all;
     }
 
-    .stats {
+    .metrics {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
-      margin: 18px 0 8px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
     }
 
-    .stat {
-      padding: 16px;
-      border-radius: var(--radius-md);
-      background: rgba(255, 255, 255, 0.56);
-      border: 1px solid rgba(104, 72, 50, 0.08);
+    .metric {
+      padding: 18px 16px;
+      border-radius: var(--radius-lg);
       text-align: center;
     }
 
-    .stat strong {
+    .metric strong {
       display: block;
-      font-size: 1.55rem;
-      color: var(--brand-deep);
+      font-size: 2rem;
       line-height: 1;
-      margin-bottom: 6px;
+      color: var(--brand-dark);
       font-family: "Noto Sans SC", "Source Han Sans SC", sans-serif;
     }
 
-    .stat span {
-      font-size: 0.84rem;
+    .metric span {
+      display: block;
+      margin-top: 8px;
       color: var(--muted);
+      font-size: 0.9rem;
     }
 
     main {
-      padding: 16px 0 64px;
+      padding: 8px 0 56px;
     }
 
     .section {
       border-radius: var(--radius-xl);
       padding: 30px;
-      margin-bottom: 24px;
+      margin-top: 22px;
     }
 
-    .section-heading {
+    .section-head {
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      gap: 20px;
+      gap: 18px;
       margin-bottom: 22px;
     }
 
-    .section-heading h2 {
-      margin: 0;
-      font-size: 1.55rem;
-    }
-
-    .section-heading p {
+    .section-head p {
       margin: 8px 0 0;
       color: var(--muted);
-      max-width: 56ch;
+      max-width: 62ch;
     }
 
-    .timeline {
+    .career-grid,
+    .highlight-grid,
+    .honor-grid,
+    .contact-grid {
       display: grid;
       gap: 16px;
-      position: relative;
     }
 
-    .timeline-item {
-      display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 22px;
+    .career-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .highlight-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .honor-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .career-card,
+    .highlight-card,
+    .honor-card,
+    .contact-card {
       padding: 22px;
       border-radius: var(--radius-lg);
-      position: relative;
-      transform: translateY(18px);
-      opacity: 0;
-      transition: opacity 0.6s ease, transform 0.6s ease;
     }
 
-    .timeline-item.visible,
-    .section.visible,
-    .card.visible,
-    .list-panel.visible {
-      transform: translateY(0);
-      opacity: 1;
-    }
-
-    .timeline-date {
+    .career-card time,
+    .label {
+      display: inline-block;
       color: var(--brand);
+      font-size: 0.84rem;
       font-family: "Noto Sans SC", "Source Han Sans SC", sans-serif;
-      font-size: 0.92rem;
       letter-spacing: 0.04em;
     }
 
-    .timeline-title {
-      margin: 0 0 10px;
-      font-size: 1.18rem;
+    .career-card h3,
+    .highlight-card h3,
+    .honor-card h3,
+    .contact-card h3 {
+      margin: 10px 0 8px;
+      font-size: 1.08rem;
     }
 
-    .timeline-meta {
+    .career-card p,
+    .highlight-card p,
+    .honor-card p,
+    .contact-card p {
+      margin: 0;
       color: var(--muted);
-      margin-bottom: 10px;
     }
 
     .bullet-list {
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
       display: grid;
       gap: 8px;
-      padding: 0;
-      margin: 0;
-      list-style: none;
-      color: #39342e;
     }
 
     .bullet-list li {
       position: relative;
       padding-left: 16px;
+      color: #39342f;
     }
 
     .bullet-list li::before {
@@ -466,143 +459,89 @@
       background: var(--brand);
     }
 
-    .grid-2,
-    .grid-3 {
-      display: grid;
-      gap: 18px;
+    .quote {
+      padding: 26px 28px;
+      border-radius: var(--radius-xl);
+      background: linear-gradient(135deg, rgba(157, 76, 35, 0.08), rgba(255, 255, 255, 0.46));
+      border: 1px solid rgba(157, 76, 35, 0.1);
+      color: #342d28;
+      font-size: 1.04rem;
     }
 
-    .grid-2 {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .grid-3 {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .card,
-    .list-panel {
-      border-radius: var(--radius-lg);
-      padding: 24px;
-      transform: translateY(18px);
-      opacity: 0;
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
-
-    .card h3,
-    .list-panel h3 {
-      margin: 0 0 14px;
-      font-size: 1.12rem;
-    }
-
-    .card p,
-    .list-panel p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .keynote {
+    .honor-link {
       display: inline-flex;
-      margin-top: 14px;
-      padding: 8px 12px;
+      align-items: center;
+      margin-top: 16px;
+      padding: 9px 14px;
       border-radius: 999px;
-      background: rgba(164, 78, 35, 0.08);
-      color: var(--brand-deep);
-      font-size: 0.85rem;
-    }
-
-    .chip-cloud {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .chip {
-      padding: 9px 12px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.56);
-      border: 1px solid rgba(104, 72, 50, 0.1);
-      color: var(--ink);
+      background: rgba(157, 76, 35, 0.08);
+      color: var(--brand-dark);
       font-size: 0.9rem;
+      font-family: "Noto Sans SC", "Source Han Sans SC", sans-serif;
     }
 
-    .link-group {
+    .honor-link:hover {
+      background: rgba(157, 76, 35, 0.14);
+    }
+
+    .link-stack {
       display: grid;
       gap: 12px;
-      margin-top: 18px;
+      margin-top: 12px;
     }
 
-    .inline-link {
-      color: var(--brand-deep);
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 3px;
-    }
-
-    .inline-link:hover {
-      color: var(--brand);
-    }
-
-    .link-card {
+    .project-link {
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       padding: 16px 18px;
       border-radius: var(--radius-md);
       background: rgba(255, 255, 255, 0.5);
-      border: 1px solid rgba(104, 72, 50, 0.08);
+      border: 1px solid rgba(87, 63, 46, 0.08);
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
-    .link-card:hover {
+    .project-link:hover {
       transform: translateY(-2px);
-      border-color: rgba(164, 78, 35, 0.22);
+      border-color: rgba(157, 76, 35, 0.2);
     }
 
-    .link-card span {
+    .project-link strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .project-link span {
       color: var(--muted);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       word-break: break-all;
     }
 
-    .columns {
-      columns: 2;
-      column-gap: 18px;
-    }
-
-    .columns li {
-      break-inside: avoid;
-      margin-bottom: 8px;
-    }
-
     .footer {
-      padding: 0 0 48px;
-      color: var(--muted);
+      padding: 0 0 42px;
       text-align: center;
+      color: var(--muted);
       font-size: 0.92rem;
     }
 
     .reveal {
-      transform: translateY(18px);
       opacity: 0;
+      transform: translateY(18px);
       transition: opacity 0.6s ease, transform 0.6s ease;
     }
 
     .reveal.visible {
-      transform: translateY(0);
       opacity: 1;
+      transform: translateY(0);
     }
 
     @media (max-width: 1080px) {
       .hero-grid,
-      .grid-3,
-      .grid-2 {
+      .career-grid,
+      .highlight-grid,
+      .honor-grid,
+      .contact-grid {
         grid-template-columns: 1fr;
-      }
-
-      .stats {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
@@ -611,36 +550,19 @@
         position: static;
       }
 
-      .topbar-inner,
-      .brand {
-        align-items: flex-start;
-      }
-
       .topbar-inner {
         flex-direction: column;
+        align-items: flex-start;
       }
 
       .nav {
         justify-content: flex-start;
       }
 
-      .hero-panel,
-      .identity,
+      .hero-main,
+      .profile,
       .section {
         padding: 24px;
-      }
-
-      .timeline-item {
-        grid-template-columns: 1fr;
-        gap: 12px;
-      }
-
-      .profile-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .columns {
-        columns: 1;
       }
     }
 
@@ -651,23 +573,20 @@
       }
 
       .hero {
-        padding-top: 20px;
+        padding-top: 22px;
       }
 
-      .hero-copy h1 {
-        font-size: 2.2rem;
-      }
-
-      .stats {
-        grid-template-columns: 1fr 1fr;
+      .hero-actions {
+        flex-direction: column;
       }
 
       .button {
         width: 100%;
       }
 
-      .hero-actions {
-        flex-direction: column;
+      .facts,
+      .metrics {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -678,15 +597,15 @@
       <div class="brand">
         <div class="brand-mark">简</div>
         <div class="brand-copy">
-          <strong>张明宝 · Personal Resume</strong>
-          <span>元宇宙教育 / 数字艺术 / 虚拟仿真 / AI 应用</span>
+          <strong>张明宝 · Resume</strong>
+          <span>博士 · 教授 · 教育元宇宙与虚拟仿真</span>
         </div>
       </div>
       <nav class="nav">
-        <a href="#about">概览</a>
-        <a href="#journey">经历</a>
-        <a href="#results">成果</a>
-        <a href="#research">学术</a>
+        <a href="#profile">概览</a>
+        <a href="#career">经历</a>
+        <a href="#highlights">成果</a>
+        <a href="#honors">荣誉</a>
         <a href="#contact">联系</a>
       </nav>
     </div>
@@ -695,325 +614,252 @@
   <div class="shell">
     <section class="hero">
       <div class="hero-grid">
-        <article class="hero-panel glass reveal">
-          <div class="eyebrow">细心从每一个细节开始</div>
-          <div class="hero-copy">
-            <h1>张明宝</h1>
-            <p>
-              教授，现任东软教育科技集团有限公司元宇宙研究院院长。长期深耕数字艺术、虚拟现实、教育元宇宙与产教融合，
-              兼具高校教学管理、科研项目统筹、产业合作落地与团队经营经验。
-            </p>
-          </div>
+        <article class="hero-main panel reveal">
+          <div class="eyebrow">Personal Resume</div>
+          <h1 class="hero-name">张明宝</h1>
+          <p class="hero-title">博士 · 教授 · 元宇宙研究院院长</p>
+          <p class="hero-summary">
+            长期深耕教育元宇宙、虚拟仿真、数字艺术与 AI+教育，兼具高校治理、科研组织、平台建设与产业协同经验。
+            目前聚焦面向医学教育、职业教育与数字教育场景的元宇宙技术研发、项目落地与人才培养体系建设。
+          </p>
           <div class="hero-tags">
             <span class="tag">20年以上从业经验</span>
-            <span class="tag">博士在读</span>
-            <span class="tag">国家级/省级项目主持</span>
-            <span class="tag">教育 + 产业双栖实践</span>
+            <span class="tag">教育与产业双线实践</span>
+            <span class="tag">主持重点项目累计 7600余万元</span>
+            <span class="tag">专业与课程建设带头人</span>
           </div>
           <div class="hero-actions">
-            <a class="button primary" href="#contact">查看联系方式</a>
-            <a class="button secondary" href="./张明宝的简历.pdf" target="_blank" rel="noreferrer">打开原始简历 PDF</a>
+            <a class="button primary" href="./张明宝的简历.pdf" target="_blank" rel="noreferrer">查看完整版简历</a>
+            <a class="button secondary" href="#contact">合作与联系</a>
           </div>
         </article>
 
         <aside class="hero-side">
-          <section class="identity glass reveal">
-            <div class="identity-header">
-              <div>
-                <h2>基本信息</h2>
-                <p>Academic Leadership · Metaverse Education</p>
-              </div>
-              <div class="seal">教</div>
+          <section class="profile panel reveal" id="profile">
+            <h2>身份概览</h2>
+            <p>以“技术驱动教育创新”为主线，持续推动课程建设、学科发展、科研转化与行业协同。</p>
+            <div class="facts">
+              <div class="fact"><span>现任职务</span><strong>东软教育科技集团 元宇宙研究院院长</strong></div>
+              <div class="fact"><span>职称</span><strong>教授</strong></div>
+              <div class="fact"><span>学位</span><strong>博士</strong></div>
+              <div class="fact"><span>研究方向</span><strong>教育元宇宙 / 虚拟仿真 / AI+教育</strong></div>
+              <div class="fact"><span>电话</span><strong>18640906102</strong></div>
+              <div class="fact"><span>邮箱</span><strong>1418843@qq.com</strong></div>
             </div>
-            <div class="profile-grid">
-              <div class="profile-item"><span>出生年月</span><strong>1982-04</strong></div>
-              <div class="profile-item"><span>性别 / 民族</span><strong>男 / 汉</strong></div>
-              <div class="profile-item"><span>籍贯</span><strong>长春</strong></div>
-              <div class="profile-item"><span>政治面貌</span><strong>中共党员</strong></div>
-              <div class="profile-item"><span>电话</span><strong>18640906102</strong></div>
-              <div class="profile-item"><span>邮箱</span><strong>1418843@qq.com</strong></div>
-            </div>
-            <div class="stats">
-              <div class="stat"><strong>20+</strong><span>年工作经验</span></div>
-              <div class="stat"><strong>60+</strong><span>重点成果条目</span></div>
-              <div class="stat"><strong>30+</strong><span>社会兼职与认证</span></div>
-              <div class="stat"><strong>20+</strong><span>代表荣誉奖励</span></div>
-            </div>
+          </section>
+
+          <section class="metrics reveal">
+            <article class="metric panel">
+              <strong>20+</strong>
+              <span>年教学与研发经验</span>
+            </article>
+            <article class="metric panel">
+              <strong>7600余万</strong>
+              <span>代表主持项目经费</span>
+            </article>
+            <article class="metric panel">
+              <strong>20+</strong>
+              <span>论文与代表发表</span>
+            </article>
+            <article class="metric panel">
+              <strong>10+</strong>
+              <span>部著作出版</span>
+            </article>
           </section>
         </aside>
       </div>
     </section>
 
     <main>
-      <section class="section reveal" id="about">
-        <div class="section-heading">
+      <section class="section reveal" id="career">
+        <div class="section-head">
           <div>
-            <h2>职业概览</h2>
-            <p>以教育数字化、虚拟仿真与元宇宙应用为主线，将教学改革、科研创新、平台建设与行业服务持续打通。</p>
+            <h2>核心经历</h2>
+            <p>从企业研发管理，到高校学院治理，再到教育科技集团研究平台负责，形成了完整的“技术研发 - 教育应用 - 产业协同”履历路径。</p>
           </div>
         </div>
-        <div class="grid-3">
-          <article class="card reveal">
-            <h3>研究与业务方向</h3>
-            <div class="chip-cloud">
-              <span class="chip">教育元宇宙</span>
-              <span class="chip">虚拟仿真 2.0</span>
-              <span class="chip">AR / VR / MR</span>
-              <span class="chip">数字人</span>
-              <span class="chip">AI + 教育</span>
-              <span class="chip">产教融合</span>
-              <span class="chip">数字艺术设计</span>
-            </div>
-          </article>
-          <article class="card reveal">
-            <h3>核心能力</h3>
+        <div class="career-grid">
+          <article class="career-card reveal">
+            <time>2023.06 - 至今</time>
+            <h3>东软教育科技集团有限公司</h3>
+            <p>元宇宙研究院院长</p>
             <ul class="bullet-list">
-              <li>教育战略规划与院校项目统筹</li>
-              <li>科研项目申报、实施与成果转化</li>
-              <li>专业建设、课程建设与竞赛指导</li>
-              <li>校企合作、政府资源对接与团队管理</li>
+              <li>负责东软教育元宇宙整体架构与实施推进。</li>
+              <li>围绕虚拟仿真 2.0、数字人、AI+教育开展产品与项目研发。</li>
+              <li>服务本科、职业教育、开放教育与继续教育场景。</li>
             </ul>
           </article>
-          <article class="card reveal">
-            <h3>当前角色</h3>
-            <p>作为元宇宙研究院负责人，围绕东软“教育元宇宙”架构推进平台建设、产品研发与多层次教育服务。</p>
-            <span class="keynote">东软教育科技集团有限公司 · 元宇宙研究院院长</span>
+          <article class="career-card reveal">
+            <time>2010.04 - 2023.06</time>
+            <h3>大连东软信息学院</h3>
+            <p>数字艺术与设计学院副院长</p>
+            <ul class="bullet-list">
+              <li>长期负责科研、竞赛、创新创业、国际合作与品牌建设。</li>
+              <li>推动动画、数字媒体技术等专业的一流专业与课程建设。</li>
+              <li>组织元宇宙相关校内建设与教学改革工作。</li>
+            </ul>
+          </article>
+          <article class="career-card reveal">
+            <time>2005.02 - 2010.04</time>
+            <h3>环球数码媒体科技（上海）有限公司</h3>
+            <p>研发总监</p>
+            <ul class="bullet-list">
+              <li>负责销售培训、招生业务与项目合作拓展。</li>
+              <li>对接政府与学校资源，推动校企合作落地。</li>
+              <li>统筹分中心资源维护、市场跟踪与团队管理。</li>
+            </ul>
           </article>
         </div>
       </section>
 
-      <section class="section reveal" id="journey">
-        <div class="section-heading">
-          <div>
-            <h2>教育背景</h2>
-            <p>艺术设计起步，延展至软件工程，再进入电子与计算机工程博士阶段，形成跨艺术、工程与教育的复合背景。</p>
-          </div>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item reveal">
-            <div class="timeline-date">2020.09 - 至今</div>
-            <div>
-              <h3 class="timeline-title">吉林大学 / 葡萄牙米尼奥大学</h3>
-              <div class="timeline-meta">电子与计算机工程 · 博士</div>
-              <ul class="bullet-list">
-                <li>聚焦数字技术、计算机工程与跨学科应用。</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-date">2012.10 - 2014.01</div>
-            <div>
-              <h3 class="timeline-title">东北大学</h3>
-              <div class="timeline-meta">软件工程 · 硕士</div>
-              <ul class="bullet-list">
-                <li>补强工程方法、系统开发与软件学科能力。</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-date">2001.09 - 2005.06</div>
-            <div>
-              <h3 class="timeline-title">吉林工程技术师范学院</h3>
-              <div class="timeline-meta">艺术设计 · 学士</div>
-              <ul class="bullet-list">
-                <li>建立数字艺术与设计方向的基础训练。</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal">
-        <div class="section-heading">
-          <div>
-            <h2>工作经历</h2>
-            <p>从企业研发管理到高校学院治理，再到教育科技集团研究院负责，形成完整的“研发 - 教学 - 转化”闭环经验。</p>
-          </div>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item reveal">
-            <div class="timeline-date">2023.06 - 至今</div>
-            <div>
-              <h3 class="timeline-title">东软教育科技集团有限公司</h3>
-              <div class="timeline-meta">元宇宙研究院院长</div>
-              <ul class="bullet-list">
-                <li>推进东软“教育元宇宙”总体架构设计与实施。</li>
-                <li>基于国家政策开展虚拟仿真 2.0 与元宇宙教育项目研发。</li>
-                <li>服务本科、职业教育、开放教育与继续教育成果转化。</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-date">2010.04 - 2023.06</div>
-            <div>
-              <h3 class="timeline-title">大连东软信息学院 / 数字艺术与设计学院</h3>
-              <div class="timeline-meta">副院长</div>
-              <ul class="bullet-list">
-                <li>带头建设动画、数字媒体技术国家级与省级一流本科专业。</li>
-                <li>主持省级一流课程《特殊情景复杂建模虚拟仿真实验教学项目》建设。</li>
-                <li>负责科研、学科竞赛、创新创业、国际合作、品牌宣传及校内元宇宙建设。</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-date">2005.02 - 2010.04</div>
-            <div>
-              <h3 class="timeline-title">环球数码媒体科技（上海）有限公司</h3>
-              <div class="timeline-meta">研发总监</div>
-              <ul class="bullet-list">
-                <li>管理销售与培训招生团队，推进市场与项目合作。</li>
-                <li>对接政府与学校资源，申请政策支持并推动校企合作。</li>
-                <li>统筹无锡分中心相关运营、资源维护与销售管理。</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" id="results">
-        <div class="section-heading">
+      <section class="section reveal" id="highlights">
+        <div class="section-head">
           <div>
             <h2>代表成果</h2>
-            <p>从横纵向科研项目、产业化平台到发明专利与课程建设，重点成果集中在教育数字化、虚拟仿真和 AI 应用场景。</p>
+            <p>结合新版简历，这里只保留最能体现当前专业价值的代表性内容，突出方向判断、项目能力与成果密度。</p>
           </div>
         </div>
-        <div class="grid-2">
-          <article class="list-panel reveal">
-            <h3>重点项目</h3>
-            <ul class="bullet-list">
-              <li>2024 高新区企业创新扶持项目：元宇宙技术背景下的教育虚拟数字平台与数字人应用产品研发，1600 万，主持。</li>
-              <li>2023 大连市健康医疗领域元宇宙教育产品和平台，6000 万，主持。</li>
-              <li>教育部产学合作协同育人项目：AR/VR 数字工厂背景下创新创业人才潜质挖掘与实践基地建设平台研究，主持。</li>
-              <li>辽宁省教育厅项目：联合弱监督学习应用于 VR/AR 的高保真虚拟数字人构建方法研究与实现，主持。</li>
-              <li>大连东软信息学院 - 大连医科大学附属第二医院医工交叉基金：基于机器学习的疼痛预测系统构建，主持。</li>
-            </ul>
+        <div class="highlight-grid">
+          <article class="highlight-card reveal">
+            <span class="label">项目与平台</span>
+            <h3>聚焦教育元宇宙与数字医疗应用</h3>
+            <p>主持项目累计经费达 7600余万元，其中包括大连市健康医疗领域元宇宙教育产品和平台、教育虚拟数字平台与数字人应用产品研发，以及 2026 年大连市重点研发计划等代表性项目。</p>
           </article>
-          <article class="list-panel reveal">
-            <h3>知识产权与平台建设</h3>
-            <ul class="bullet-list">
-              <li>发明专利：医学麻醉仿真模拟实验操作台、沉浸式疼痛程度观察装置、多站雷达融合监测系统等。</li>
-              <li>软件著作权：麻醉学虚拟仿真教学软件、海洋水下作业应急装备虚拟仿真系统、Maya 建模虚拟仿真系统等多项。</li>
-              <li>国家级 / 省级专业与课程建设：动画国家一流本科专业建设点、省级一流本科课程、省级实验教学示范中心等。</li>
-            </ul>
+          <article class="highlight-card reveal">
+            <span class="label">教学与学科建设</span>
+            <h3>专业、课程、平台一体推进</h3>
+            <p>长期担任动画、数字媒体技术等专业建设带头人，推动国家级、省级一流专业与课程建设，形成课程、平台、实践基地协同发展的建设路径。</p>
+          </article>
+          <article class="highlight-card reveal">
+            <span class="label">科研与知识产权</span>
+            <h3>兼具纵向项目与技术成果转化能力</h3>
+            <p>主持多项省市级科研与教改项目，拥有多项发明专利与软件著作权，研究主题覆盖虚拟现实、数字人、人机交互、智慧教育与医学仿真。</p>
+          </article>
+          <article class="highlight-card reveal">
+            <span class="label">出版与论文</span>
+            <h3>持续输出著作与国际发表</h3>
+            <p>出版《计算机视觉与应用实战》《Maya动画建模基础与实战全解析》《虚拟现实技术》等著作，并在 Scientific Reports、Pattern Recognition Letters 等期刊发表论文。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="honors">
+        <div class="section-head">
+          <div>
+            <h2>精选荣誉</h2>
+            <p>保留最具辨识度的代表项，既体现专业影响力，也保留证书可查阅入口。</p>
+          </div>
+        </div>
+        <div class="honor-grid">
+          <article class="honor-card reveal">
+            <span class="label">教学成果</span>
+            <h3>辽宁省教学成果奖一等奖</h3>
+            <p>聚焦数字艺术创新实践平台建设与应用，是教学改革与人才培养成果的重要代表。</p>
+            <a class="honor-link" href="./assets/liaoning-teaching-award.jpg" target="_blank" rel="noreferrer">查看证书</a>
+          </article>
+          <article class="honor-card reveal">
+            <span class="label">专业竞赛</span>
+            <h3>全国高校数字艺术设计大赛优秀指导教师</h3>
+            <p>体现数字艺术设计教育与竞赛指导方面的持续成果与专业认可。</p>
+            <a class="honor-link" href="./assets/ncda-excellent-teacher.jpg" target="_blank" rel="noreferrer">查看证书</a>
+          </article>
+          <article class="honor-card reveal">
+            <span class="label">技能赛事</span>
+            <h3>辽宁省“虚拟现实工程技术人员”第一名</h3>
+            <p>体现虚拟现实技术应用与职业技能竞赛中的硬实力与专业竞争力。</p>
+            <a class="honor-link" href="./assets/vr-first-prize.jpg" target="_blank" rel="noreferrer">查看证书</a>
+          </article>
+          <article class="honor-card reveal">
+            <span class="label">行业认可</span>
+            <h3>辽宁省技术能手</h3>
+            <p>代表在数字技术应用与职业能力方面获得的省级专业认可。</p>
+            <a class="honor-link" href="./assets/liaoning-jishunengshou.jpg" target="_blank" rel="noreferrer">查看证书</a>
           </article>
         </div>
       </section>
 
       <section class="section reveal">
-        <div class="section-heading">
+        <div class="section-head">
           <div>
-            <h2>荣誉与社会服务</h2>
-            <p>在教学成果、竞赛指导、行业标准、裁判与专家评审等维度长期持续输出，兼具学术影响力与行业参与度。</p>
+            <h2>社会服务与行业角色</h2>
+            <p>新版简历里这一部分非常丰富，网页版不逐条展开，而是用角色归纳更清晰地展示你的行业位置。</p>
           </div>
         </div>
-        <div class="grid-2">
-          <article class="card reveal">
-            <h3>代表荣誉</h3>
-            <ul class="bullet-list columns">
-              <li><a class="inline-link" href="./assets/liaoning-teaching-award.jpg" target="_blank" rel="noreferrer">辽宁省教学成果奖一等奖</a></li>
-              <li><a class="inline-link" href="./assets/ncda-excellent-teacher.jpg" target="_blank" rel="noreferrer">全国高校数字艺术设计大赛优秀指导教师</a></li>
-              <li><a class="inline-link" href="./assets/ad-award-teacher.jpg" target="_blank" rel="noreferrer">全国大学生广告奖优秀指导教师</a></li>
-              <li><a class="inline-link" href="./assets/vr-first-prize.jpg" target="_blank" rel="noreferrer">辽宁省“虚拟现实工程技术人员”第一名</a></li>
-              <li><a class="inline-link" href="./assets/liaoning-jishunengshou.jpg" target="_blank" rel="noreferrer">辽宁省技术能手</a></li>
-              <li><a class="inline-link" href="./assets/liaoning-ai-award.jpg" target="_blank" rel="noreferrer">辽宁省青年 AI 创新大赛企业赛道三等奖</a></li>
-            </ul>
+        <div class="highlight-grid">
+          <article class="highlight-card reveal">
+            <span class="label">专家评审</span>
+            <h3>评审专家与赛事裁判</h3>
+            <p>长期参与职业教育、数字技术、虚拟现实等领域的评审、裁判与技术支持工作，覆盖多个省级、国家级赛事与项目。</p>
           </article>
-          <article class="card reveal">
-            <h3>社会兼职与专家身份</h3>
-            <ul class="bullet-list columns">
-              <li>辽宁省虚拟现实与仿真教学专家</li>
-              <li>全国高校数字艺术设计大赛学术委员会成员及评审专家</li>
-              <li>全国工业和信息化职业教育教学指导分委员会动漫制作技术组副组长</li>
-              <li>元宇宙与虚拟现实工作组副组长</li>
-              <li>多省职业院校技能大赛裁判 / 技术支持专家</li>
-              <li>产业教授、创业导师、校外研究生指导教师</li>
-            </ul>
+          <article class="highlight-card reveal">
+            <span class="label">行业组织</span>
+            <h3>学会、协会与工作组任职</h3>
+            <p>担任元宇宙与虚拟现实工作组副组长、相关学会常务委员及多个行业组织成员，持续参与标准、评价与专业建设工作。</p>
           </article>
-        </div>
-      </section>
-
-      <section class="section reveal" id="research">
-        <div class="section-heading">
-          <div>
-            <h2>著作与论文</h2>
-            <p>兼顾教材出版与国际学术发表，研究主题覆盖计算机视觉、文本分类、虚拟现实教学、智能教室与交互设计等方向。</p>
-          </div>
-        </div>
-        <div class="grid-2">
-          <article class="list-panel reveal">
-            <h3>代表著作</h3>
-            <ul class="bullet-list">
-              <li>《计算机视觉与应用实战》</li>
-              <li>《Maya动画建模基础与实战全解析》</li>
-              <li>《三维高级渲染》</li>
-              <li>《人机交互技术》</li>
-              <li>《虚拟现实技术》</li>
-              <li>《Nuke数字合成》</li>
-            </ul>
+          <article class="highlight-card reveal">
+            <span class="label">院校合作</span>
+            <h3>产业教授与校外导师</h3>
+            <p>受聘多所高校担任产业教授、校外指导教师和育人项目专家，推动校企协同与复合型人才培养。</p>
           </article>
-          <article class="list-panel reveal">
-            <h3>代表论文</h3>
-            <ul class="bullet-list">
-              <li>Scientific Reports：Personalized vehicle trajectory prediction method based on driving style classification（2025）</li>
-              <li>Pattern Recognition Letters：Few-shot Hierarchical Text Classification with Bidirectional Path Constraint by label weighting（2025）</li>
-              <li>IET Journals：An efficient lightweight people detection method for occlusion and crowding scenarios（2025）</li>
-              <li>CDIO2023、FC2020、ICCESSH 2019 等会议与期刊多篇论文。</li>
-            </ul>
+          <article class="highlight-card reveal">
+            <span class="label">跨界延展</span>
+            <h3>教育、技术与应用场景融合</h3>
+            <p>将数字艺术、虚拟现实、人工智能与医学教育、职业教育、行业培训等场景持续打通，形成稳定的跨界落地能力。</p>
           </article>
         </div>
       </section>
 
       <section class="section reveal">
-        <div class="section-heading">
+        <div class="section-head">
           <div>
-            <h2>项目展示</h2>
-            <p>保留原简历中的在线展示入口，便于在 H5 页面中直接延展到平台和案例层面。</p>
+            <h2>项目入口</h2>
+            <p>保留少量最有代表性的线上入口，方便外部直接延展到平台与案例层面。</p>
           </div>
         </div>
-        <div class="link-group">
-          <a class="link-card reveal" href="https://metaverse.neuedu.com/" target="_blank" rel="noreferrer">
+        <div class="link-stack">
+          <a class="project-link reveal" href="https://metaverse.neuedu.com/" target="_blank" rel="noreferrer">
             <div>
               <strong>元宇宙创意创作分享平台</strong>
               <span>https://metaverse.neuedu.com/</span>
             </div>
-            <span>打开链接</span>
+            <span>打开</span>
           </a>
-          <a class="link-card reveal" href="https://vr.shinewonder.com/pano/page/publik/pklimit?inf=CELEFDCEAFMB@FELM" target="_blank" rel="noreferrer">
+          <a class="project-link reveal" href="https://vr.shinewonder.com/pano/page/publik/pklimit?inf=CELEFDCEAFMB@FELM" target="_blank" rel="noreferrer">
             <div>
               <strong>实训室案例：六安人工智能创新中心</strong>
               <span>https://vr.shinewonder.com/pano/page/publik/pklimit?inf=CELEFDCEAFMB@FELM</span>
             </div>
-            <span>打开链接</span>
+            <span>打开</span>
           </a>
         </div>
       </section>
 
       <section class="section reveal" id="contact">
-        <div class="section-heading">
+        <div class="section-head">
           <div>
-            <h2>联系与协作</h2>
-            <p>适用于院校合作、教育元宇宙项目、课程建设、专业建设、科研联合申报与产业服务对接。</p>
+            <h2>联系与合作</h2>
+            <p>适用于教育元宇宙、虚拟仿真、数字课程建设、专业建设、科研协作及产教融合项目对接。</p>
           </div>
         </div>
-        <div class="grid-3">
-          <article class="card reveal">
+        <div class="contact-grid">
+          <article class="contact-card reveal">
             <h3>电话</h3>
             <p>18640906102</p>
           </article>
-          <article class="card reveal">
+          <article class="contact-card reveal">
             <h3>邮箱</h3>
             <p>1418843@qq.com</p>
           </article>
-          <article class="card reveal">
-            <h3>适合合作方向</h3>
-            <p>教育数字化、虚拟仿真、元宇宙平台、AI 教育应用、产教融合项目。</p>
+          <article class="contact-card reveal">
+            <h3>合作方向</h3>
+            <p>教育数字化、元宇宙平台、AI+教育、虚拟仿真、数字医疗与产教融合项目。</p>
           </article>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      基于原始 PDF 简历整理设计，适配电脑与手机浏览。
+      基于最新版 PDF 简历内容整理重构，适配电脑与手机浏览。
     </footer>
   </div>
 
@@ -1021,13 +867,13 @@
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
+          entry.target.classList.add("visible");
           observer.unobserve(entry.target);
         }
       });
     }, { threshold: 0.12 });
 
-    document.querySelectorAll('.reveal').forEach((node) => observer.observe(node));
+    document.querySelectorAll(".reveal").forEach((node) => observer.observe(node));
   </script>
 </body>
 </html>
